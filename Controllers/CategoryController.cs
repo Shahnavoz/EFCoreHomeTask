@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using MiniLibraryAPI.DTOs;
 using MiniLibraryAPI.DTOs.Filters;
 using MiniLibraryAPI.Entities;
 using MiniLibraryAPI.Responses;
@@ -11,14 +12,14 @@ namespace MiniLibraryAPI.Controllers;
 public class CategoryController(ICategoryService service) : ControllerBase
 {
     [HttpPost]
-    public async Task<ActionResult<Category>> AddCategory([FromBody] Category category)
+    public async Task<ActionResult<Category>> AddCategory([FromBody] AddCategoryDto categoryDto)
     {
-        var createdCategory = await service.AddCategory(category);
+        var createdCategory = await service.AddCategory(categoryDto);
         return Ok(createdCategory);
     }
 
     [HttpGet("AllCategories")]
-    public async Task<List<Category>> GetCategoriesAsync([FromQuery]CategoryFilter filter)
+    public async Task<Response<ResponseGetList<List<Category>>>> GetCategoriesAsync([FromQuery]CategoryFilter filter)
     {
         return await service.GetCategoriesAsync(filter);
     }
@@ -30,9 +31,9 @@ public class CategoryController(ICategoryService service) : ControllerBase
     }
 
     [HttpPut]
-    public async Task<Response<string>> UpdateCategory([FromBody] Category category)
+    public async Task<Response<string>> UpdateCategory([FromBody] UpdateCategoryDto categoryDto)
     {
-        return await service.UpdateCategory(category);
+        return await service.UpdateCategory(categoryDto);
     }
 
     [HttpDelete("{id}")]

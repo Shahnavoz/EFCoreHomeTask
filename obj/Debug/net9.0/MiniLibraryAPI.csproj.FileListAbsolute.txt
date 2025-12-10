@@ -132,3 +132,5 @@ C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\obj\Debug\net9.0\refi
 C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\obj\Debug\net9.0\MiniLibraryAPI.pdb
 C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\obj\Debug\net9.0\MiniLibraryAPI.genruntimeconfig.cache
 C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\obj\Debug\net9.0\ref\MiniLibraryAPI.dll
+C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\bin\Debug\net9.0\AutoMapper.dll
+C:\Users\Shahnavoz\Downloads\MiniLibraryAPI\MiniLibraryAPI\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
